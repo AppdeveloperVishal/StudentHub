@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">StudentHub</string>
+    <string name="student">STUDENT</string>
+    <string name="hub">HUB</string>
+    <string name="learn_explore_grow">Learn:Explore:Grow</string>
+    <string name="play_audio">Play Audio</string>
+    <string name="play_song_1">Play Song 1</string>
+    <string name="play_song_2">Play Song 2</string>
+    <string name="next_audio">Next Song</string>
+    <string name="pause_audio">Pause Audio</string>
+</resources>
